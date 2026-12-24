@@ -1,5 +1,7 @@
 <div align="center">
 
+[![Notebook CI](https://github.com/adityadhope14/SmartCart-Clustering-System/actions/workflows/notebook-ci.yml/badge.svg)](https://github.com/adityadhope14/SmartCart-Clustering-System/actions/workflows/notebook-ci.yml)
+
 # 🛒 SmartCart – Customer Clustering System
 
 ### Discovering Customer Behaviour Through Unsupervised Machine Learning
@@ -304,3 +306,21 @@ Run all remaining cells sequentially.
 ⭐ **If you find this project useful, consider starring the repository!**
 
 </div>
+
+
+---
+
+## Project Documentation
+
+| Document | Description |
+|---|---|
+| [Dataset Documentation](docs/DATASET.md) | Dataset structure and preprocessing |
+| [Model Limitations](docs/MODEL_LIMITATIONS.md) | Technical limitations and future validation |
+| [Contributing](CONTRIBUTING.md) | Development and contribution guidelines |
+| [Security Policy](SECURITY.md) | Security and privacy practices |
+
+## Reproducibility
+
+Dependencies are version-pinned in `requirements.txt`.
+GitHub Actions automatically validates notebook execution.
+Check the CI badge for the latest validation status.
